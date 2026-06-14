@@ -1,0 +1,77 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'segoe ui',sans-serif;
+}
+body{
+    background: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    background: #e0e0e0;
+    padding: 40px 30px;
+    border-radius: 20px;
+    width: 320px;
+    box-shadow: 8px 8px 16px #ffffff, -8px -8px 16px #ffffff;
+    text-align: center;
+}
+.logo{
+    font-family: "Pacifico",cursive;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+input{
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 12px;
+    background: #e0e0e0;
+    box-shadow: inset 5px 5px 10px #bebebe, inset -5px -5px 10px #fff ;
+    font-size: 14px;
+}
+.btn{
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #e0e0e0;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 6px 6px 10px #bebebe, -6px -6px 10px #3d3c3c;
+    font-weight: bold;
+    cursor: pointer;
+}
+.divider{
+    margin: 20px 0px;
+    color: #999;
+    font-size: 14px;
+}
+.facebook-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.facebook-btn i{
+    color: #1877f2;
+}
+.login-link{
+    margin-top: 20px;
+    font-size: 13px;
+    color: #555;
+}
+.login-link a{
+    text-decoration: none;
+    color: #1877f2;
+    font-weight: 500
+}
+.btn:hover{
+    background-color: blue;
+    color: white;
+    transform: scale(1.07);
+    transition: 0.5s;
+}
